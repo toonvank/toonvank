@@ -1,46 +1,27 @@
-<div align="center">
+### Hey, I'm Toon 👋
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:fb8c00,100:d65d0e&height=120&section=header&text=toonvank&fontSize=70&animation=fadeIn&fontAlignY=38" width="100%" />
+Developer from Belgium, Applied Computer Science graduate from PXL Hasselt.
+Mostly I build tools for myself: CLIs, scrapers, browser extensions, Android apps and the odd firmware hack.
+They run on a Proxmox homelab at home.
 
-</div>
+Lately I've been writing audio firmware for the M-VAVE FM-1 and talking to cheap smartwatches over BLE.
 
----
+### Projects
 
-Software developer from Belgium. I build small tools, contribute to open source when something breaks, and like automating things that probably don't need automating.
+| | | |
+| :--- | :--- | :---: |
+| **[owui-cli](https://github.com/toonvank/owui-cli)** | A terminal UI for Open WebUI in the style of Claude Code. One static binary with streaming chat, RAG and a model picker | Go |
+| **[fm1-oxide](https://github.com/toonvank/fm1-oxide)** | Standalone firmware for the M-VAVE FM-1: a piano that plays itself into a tape loop that slowly wears out | C |
+| **[mosaic-link-android](https://github.com/toonvank/mosaic-link-android)** | Android companion for the HK8 PRO MAX watch that syncs the clock and converts Clock2 watchfaces, sending them over BLE | Kotlin |
+| **[Ollama-Hack-V2](https://github.com/toonvank/Ollama-Hack-V2)** | Fork of Ollama-Hack: routes across many Ollama endpoints behind one OpenAI-compatible API, with a web UI | Go |
+| **[aliexpress-price-peek](https://github.com/toonvank/aliexpress-price-peek)** | Firefox/Chrome extension that compares AliExpress prices logged in vs. as a guest | JS |
+| **[dynamic-json-cv](https://github.com/toonvank/dynamic-json-cv)** | A CV built from a single JSON file, because I hate Canva | HTML |
 
-**Interested in:** Python, Go, browser automation, self-hosting, LLM tooling.
+### Stack
 
----
+<img src="https://skillicons.dev/icons?i=go,py,cs,dotnet,ts,js,java,kotlin,c,vue,postgres,docker,linux&perline=13" />
 
-### public projects
+### Elsewhere
 
-| repo | what it does |
-| :--- | :--- |
-| **[aliexpress-price-peek](https://github.com/toonvank/aliexpress-price-peek)** | Browser extension that exposes AliExpress guest vs. logged-in price differences |
-| **[owui-cli](https://github.com/toonvank/owui-cli)** | Go CLI for Open WebUI — chat from your shell |
-| **[I-Talent-Portfolio](https://github.com/toonvank/I-Talent-Portfolio)** | Portfolio platform built at PXL |
-| **[Face-Gesture-Control-for-Anki](https://github.com/toonvank/Face-Gesture-Control-for-Anki)** | Control Anki flashcards with face gestures |
-
----
-
-### tech
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,php,laravel,js,ts,java,python,go,docker,linux,postgres,redis,azure,aws,git,flutter,figma&theme=dark" />
-</div>
-
----
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=toonvank&show_icons=true&theme=gruvbox&count_private=true&hide_border=true" height="170px" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=toonvank&layout=compact&theme=gruvbox&hide_border=true" height="170px" />
-</div>
-
-<br/>
-
-<div align="center">
-  <a href="https://linkedin.com/in/toonvank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" /></a>
-  <a href="https://toonvank.com"><img src="https://img.shields.io/badge/toonvank.com-333?style=flat-square" /></a>
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:fb8c00,100:d65d0e&height=80&section=footer" width="100%" />
+[![Website](https://img.shields.io/badge/toonvank.com-222?style=flat-square&logo=googlechrome&logoColor=white)](https://toonvank.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/toonvank)
